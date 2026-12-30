@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-30T05:30:00Z",
+  "_captured_run_id": "r_c1435110beca4ad482219bbbf4d95822",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.CLAIM_REQUEST has 4 observations and 12 variables.",
+    "NOTE: The data set WORK.CLAIM_REQUEST has 4 observations and 12 variables.",
+    "NOTE: The data set WORK.CLAIM_REQUEST has 4 observations and 12 variables.",
+    "NOTE: The data set WORK.CLAIM_REQUEST has 4 observations and 12 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

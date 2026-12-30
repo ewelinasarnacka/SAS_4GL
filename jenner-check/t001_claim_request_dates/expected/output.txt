@@ -1,0 +1,31 @@
+                                                   The Jenner System            05:28 Wednesday, December 30, 2026     1
+
+                                                                            L
+                                                                            I
+                                                                            K
+                                           r                                W
+                                           e                                I
+                                           g                                D     r
+                                           i                                A     e
+                                c          s                                C     g
+                                o          t                              t J     i
+                                n          r                              i A     s                             I
+                                f          a                              m _     t      c                      N
+                     p          i          t                              e B     r      o                      _
+                     a          r          i          r  c                _ E     a      n                    T T
+          r          y          m          o          e  l    c           t Z     t      f                    A A
+          e          _          _          n          f  a    o       i   o P     i      i      p             R R
+        c q          d          d          _          u  i    v       n   _ O     o      r      a             G G
+        l u          a          a          d          s  m    e       s   c _     n      m      y             E E
+        a e          t          t          a          e  _    r       r   o R     _      _      _             T T
+        i s          e          e          t          _  s    _       _   n E     m      m      m             _ _
+        m t          _          _          e          d  t    t       t   f D     o      o      o             T T
+      O _ _          m          m          _          a  a    y       y   i N s   n      n      n             I I
+      b i i          i          i          c          t  t    p       p   r I _   t      t      t             M M
+      s d d          n          n          r          e  e    e       e   m A d   h      h      h             E E
+
+      1 1 1 2020-01-05 2020-01-03 2020-01-01          .  5 MTPL     1001 12 0 0 2020/1 2020/1 2020/1 2020-01-03 1
+      2 2 1          . 2020-02-20 2020-02-10          .  5 CSC_FULL 1001  8 0 0 2020/2 2020/2 /      2020-02-20 1
+      3 3 1          .          . 2020-03-15 2020-03-18 10 HOME     3001 20 0 1 2020/3 /      /      2020-03-18 0
+      4 4 2 2020-04-02 2020-04-01 2020-03-28          .  5 PA       2101 15 1 0 2020/3 2020/4 2020/4 2020-04-01 0
+

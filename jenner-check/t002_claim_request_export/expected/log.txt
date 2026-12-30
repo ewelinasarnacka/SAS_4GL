@@ -1,0 +1,52 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* mock stand-in for the prepared claim_request table */
+4          data claim_request;
+5          format pay_date_min registration_date_cr confirm_date_min refuse_date target_time yymmdd10.;
+6          input claim_id request_id insr_type cover_type :$10. reserve_obj pay_date_min :yymmdd10. registration_date_cr :yymmdd10. confirm_date_min :yymmdd10. refuse_date :yymmdd10. target_time :yymmdd10.;
+7          datalines;
+12         ;
+13         run;
+
+NOTE: The data set WORK.CLAIM_REQUEST has 4 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14
+15         proc sql;
+16         create table claim_request_export as
+17         select case when cover_type like 'CSC%' then 'CASCO'
+18         			when insr_type=3001 then 'HOME'
+19         		else cover_type end as cover_type2, catt(claim_id,'_',request_id) as claim_no,
+20         		case when insr_type=1001 then 'MOTOR'
+21         			 when insr_type =3001 then 'HOME'
+22         			 when insr_type =4001 then 'SME'
+23         			 when insr_type =1201 then 'KOMIS'
+24         			 when insr_type =2101 then 'NNW' end as insr_type_desc,
+25         substr(put(pay_date_min,yymmdd10.),1,10) as pay_date_min,
+26         substr(put(confirm_date_min,yymmdd10.),1,10) as confirm_date_min,
+27         substr(put(registration_date_cr,yymmdd10.),1,10) as registration_date_cr,
+28         substr(put(refuse_date,yymmdd10.),1,10) as refuse_date,
+29         floor(reserve_obj)+1 as reserve_obj_zaokr,
+30         put(target_time,yymmd.) as targent_month,
+31         substr(put(target_time,yymmdd10.),1,10) as target_time
+32         from claim_request c
+33         ;quit;
+NOTE: Table WORK.CLAIM_REQUEST_EXPORT created, with 4 rows and 10 columns.
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+34
+35         proc print data=claim_request_export; run;
+
+NOTE: There were 4 observations read from the data set WORK.CLAIM_REQUEST_EXPORT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
