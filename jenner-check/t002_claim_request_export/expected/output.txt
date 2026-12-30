@@ -1,0 +1,11 @@
+                                                   The Jenner System            05:28 Wednesday, December 30, 2026     1
+
+                        insr_
+      cover_   claim_   type_   pay_date_     confirm_    registration_    refuse_      reserve_   targent_    target_
+Obs   type2      no     desc       min        date_min       date_cr         date      obj_zaokr    month        time
+
+ 1    MTPL      1_1     MOTOR   2020-01-05   2020-01-03    2020-01-01              .      121      2020-01    2020-01-03
+ 2    CASCO     2_1     MOTOR            .   2020-02-20    2020-02-10              .        1      2020-02    2020-02-20
+ 3    HOME      3_1     HOME             .            .    2020-03-15     2020-03-18       34      2020-03    2020-03-18
+ 4    PA        4_2     NNW     2020-04-02   2020-04-01    2020-03-28              .        9      2020-04    2020-04-01
+

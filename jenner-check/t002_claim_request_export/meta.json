@@ -1,0 +1,1 @@
+{"bundle":"t002_claim_request_export","source_file":"4GL_Report_01.sas","source_blob_sha":"86fa045c34d6928acc19f039f52cc44696652200","source_commit":"a2b47702d90898395b57f58fcc5182f702e395b2","notes":"claim_request_export PROC SQL step (lines 144-170, trimmed to a subset of the date columns) on 4 mock rows"}
